@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "ys_why_skeletons_fear_dogs",
+  "version": "${version}",
+  "name": "Why Skeletons Fear Dogs",
+  "description": "A Java Fabric prototype: nearby wolves become aggressive toward skeletons and attack them.",
+  "authors": [
+    "YashuStudio (Java recreation prototype)"
+  ],
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.yashustudio.ysdogs.WhySkeletonsFearDogs"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
